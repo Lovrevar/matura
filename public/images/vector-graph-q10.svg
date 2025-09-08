@@ -1,0 +1,66 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="white"/>
+  
+  <!-- Grid -->
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="300" fill="url(#grid)"/>
+  
+  <!-- Coordinate axes -->
+  <!-- X-axis -->
+  <line x1="20" y1="180" x2="380" y2="180" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- Y-axis -->
+  <line x1="200" y1="20" x2="200" y2="280" stroke="black" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" 
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="black"/>
+    </marker>
+    <marker id="vectorarrow" markerWidth="8" markerHeight="6" 
+            refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="red"/>
+    </marker>
+  </defs>
+  
+  <!-- Axis labels -->
+  <text x="390" y="185" font-family="Arial" font-size="14" text-anchor="middle">x</text>
+  <text x="205" y="15" font-family="Arial" font-size="14" text-anchor="middle">y</text>
+  
+  <!-- Origin -->
+  <text x="190" y="195" font-family="Arial" font-size="12" text-anchor="middle">0</text>
+  
+  <!-- Grid numbers -->
+  <!-- X-axis numbers -->
+  <text x="240" y="195" font-family="Arial" font-size="10" text-anchor="middle">1</text>
+  <text x="280" y="195" font-family="Arial" font-size="10" text-anchor="middle">2</text>
+  <text x="320" y="195" font-family="Arial" font-size="10" text-anchor="middle">3</text>
+  <text x="160" y="195" font-family="Arial" font-size="10" text-anchor="middle">-1</text>
+  <text x="120" y="195" font-family="Arial" font-size="10" text-anchor="middle">-2</text>
+  <text x="80" y="195" font-family="Arial" font-size="10" text-anchor="middle">-3</text>
+  <text x="40" y="195" font-family="Arial" font-size="10" text-anchor="middle">-4</text>
+  
+  <!-- Y-axis numbers -->
+  <text x="190" y="145" font-family="Arial" font-size="10" text-anchor="middle">1</text>
+  <text x="190" y="105" font-family="Arial" font-size="10" text-anchor="middle">2</text>
+  <text x="190" y="65" font-family="Arial" font-size="10" text-anchor="middle">3</text>
+  <text x="190" y="215" font-family="Arial" font-size="10" text-anchor="middle">-1</text>
+  <text x="190" y="255" font-family="Arial" font-size="10" text-anchor="middle">-2</text>
+  
+  <!-- Vector arrow from origin to (-4, -3) -->
+  <!-- Scale: each unit = 40 pixels, origin at (200, 180) -->
+  <!-- Point (-4, -3) maps to (200 - 4*40, 180 + 3*40) = (40, 240) -->
+  <line x1="200" y1="180" x2="40" y2="240" stroke="red" stroke-width="3" marker-end="url(#vectorarrow)"/>
+  
+  <!-- Vector label -->
+  <text x="110" y="220" font-family="Arial" font-size="14" fill="red" font-weight="bold">a⃗</text>
+  
+  <!-- Dotted lines to show coordinates -->
+  <line x1="40" y1="180" x2="40" y2="240" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="200" y1="240" x2="40" y2="240" stroke="#888" stroke-width="1" stroke-dasharray="3,3"/>
+</svg>
